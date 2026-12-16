@@ -84,15 +84,11 @@
     max-width: 50%;
   }
   .about__text {
-    margin: 20px 5% 40px 5%;
+    margin: 0 5%;
     font-size: 3vw;
   }
-  .button__resume {
-    margin-top: 20px;
-    position: inherit;
-  }
-  #divAbout {
-    height: unset;
+  #about_CV {
+    align-self: flex-end;
   }
 }
 @media (max-width: 510px) {

@@ -4,20 +4,23 @@
     flex-direction: column;
   
     width: 100%;
-    height: 100vh;
+    min-height: 100vh;
+    padding-bottom: 40px;
+    box-sizing: border-box;
   }
   
   #about_container {
-    position: relative;
     margin: 20px 20%;
     width: 60%;
     display: grid;
-    grid-template-columns: 40% 60%;
-    /* height: 70%; */
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 20px;
   }
   .about__image {
-    max-width: 100%;
-    height: 85%;
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    grid-row: 1 / 3;
     object-fit: cover;
     border: 5px solid orange;
     border-bottom-right-radius: 9vw;
@@ -26,6 +29,7 @@
     margin: auto 0;
   }
   .about__text {
+    grid-column: 2;
     font-size: 1.2vw;
     line-height: 1.6;
     margin: auto 0;
@@ -33,10 +37,11 @@
   }
   .button__resume {
     display: flex;
-    position: absolute;
     line-height: 1.4;
-    bottom: 0;
-    right: 0;
+  }
+  #about_CV {
+    grid-column: 2;
+    justify-self: end;
   }
   .about__icon {
   
