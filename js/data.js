@@ -152,14 +152,14 @@ export const aboutText = [
     engViewCV: "View Resume",
     engCV: "./assets/Miguel_Abelleira_CV(eng).pdf",
     engAboutContent:
-      " Hi! My name is Miguel Abelleira, and I'm a Junior Full Stack Developer based in Santiago de Compostela, Spain. After more than twenty years working in pharmaceutical industry, in 2022 I decided to make a 180º turn in my life and focus my career on one of my two major passions: programming. \nAs a result I've recently completed an intensive Full Stack Developer BootCamp with UpgradeHub, which has probably been one of the best decisions I've ever made. Oh, and in case you're wondering, my other big passion is music!",
+      " Hi! I'm Miguel Abelleira, a Full Stack Developer based in Santiago de Compostela, Spain. After more than twenty years in the pharmaceutical industry, in 2022 I decided to turn one of my greatest passions, programming, into my profession.\nAfter completing my Full Stack Development bootcamp at UpgradeHub, I embarked on a new chapter in my career that led me to my current role as a Software Engineer at NTT DATA, where I work on various frontend development projects, expanding my knowledge and taking on new technological challenges.\n\nMy background allows me to combine the experience and skills acquired throughout my years in the corporate world with the curiosity, creativity and eagerness to learn that inspired me to pursue a career in software development.\n\nOh, and in case you were wondering, my other great passion is still music!",
   },
   {
     esAboutTitle: "Sobre mí",
     esViewCV: "Ver mi CV",
     esCV: "./assets/Miguel_Abelleira_CV(es).pdf",
     esAboutContent:
-      "¡Hola! Mi nombre es Miguel Abelleira y soy un Desarrollador Full Stack Junior actualmente ubicado en Santiago de Compostela, España. Después de más de veinte años trabajando en la industria farmacéutica, en 2022 decidí dar un giro de 180 grados en mi vida y centrar mi carrera profesional en una de mis dos grandes pasiones: la programación. \nComo resultado, recientemente he terminado un BootCamp de Desarrollo Full Stack con UpgradeHub, lo cual probablemente ha sido una de las mejores decisiones que he tomado nunca. ¡Ah, y por si te lo preguntabas, mi otra gran pasión es la música!",
+      "¡Hola! Soy Miguel Abelleira, desarrollador Full Stack afincado en Santiago de Compostela, España. Después de más de veinte años de trayectoria profesional en la industria farmacéutica, en 2022 decidí convertir una de mis grandes pasiones, la programación, en mi profesión. \nTras completar mi formación en Desarrollo Full Stack en UpgradeHub, inicié una nueva etapa profesional que me ha llevado a trabajar como Software Engineer en NTT DATA, donde participo en diferentes proyectos de desarrollo frontend, ampliando mis conocimientos y afrontando nuevos retos tecnológicos.\n\nMi trayectoria me permite combinar la experiencia y las habilidades adquiridas durante años en el mundo empresarial con la curiosidad, la creatividad y las ganas de seguir aprendiendo que me llevaron a dedicarme al desarrollo de software.\n\n¡Ah, y por si te lo preguntabas, mi otra gran pasión sigue siendo la música!",
   },
 ];
 
